@@ -91,6 +91,14 @@
                                         <p class="m-0">Order #158634-4513756128</p>
                                     </div>
                                     <div class="card-letter">
+                                        <label for="" class="h6 text-dark fw-bold">Propery Name</label>
+                                        <label for="" class="h6 text-dark">Property-1</label>
+                                    </div>
+                                    <div class="card-letter">
+                                        <label for="" class="h6 text-dark fw-bold">Place</label>
+                                        <label for="" class="h6 text-dark">Mumbai</label>
+                                    </div>
+                                    <div class="card-letter">
                                         <label for="">Check In</label>
                                         <label for="">july 12, 2024</label>
                                     </div>
@@ -109,13 +117,13 @@
                                     </div>
                                     <hr>
                                     <div class="card-letter">
-                                        <h4>
+                                        <h4 class="fw-bold">
                                             Total amout:
                                         </h4>
                                         <h4>₹3500</h4>
                                     </div>
                                     <div class="card-letter">
-                                        <h4>Paid:</h4>
+                                        <h4 class="fw-bold">Paid:</h4>
                                         <h4>₹0</h4>
                                     </div>
 

@@ -15,7 +15,30 @@
                 pick your favorite novel from
                 the in-house library, enjoy coffee plantation tours, and savor home-cooked meals. A mere 20 minutes away
                 from Silver Cascade Falls and Kodaikanal Lake.</p>
+<div>
+    <h3 class="text-center fs-2">Image Gallery</h3>
+<div class="gallery-wrapper">
+  <div class="gallery-container" id="galleryScroll">
+    <div class="gallery-track">
+      <div class="gallery-item"><img src="bootstrap/images/home-img1.webp" alt="House" onclick="zoomImage(this.src)"></div>
+      <div class="gallery-item"><img src="bootstrap/images/home-img-2.webp" alt="House" onclick="zoomImage(this.src)"></div>
+      <div class="gallery-item"><img src="bootstrap/images/home-img1.webp" alt="House" onclick="zoomImage(this.src)"></div>
+      <div class="gallery-item"><img src="bootstrap/images/home-img-3.webp" alt="House" onclick="zoomImage(this.src)"></div>
+      <div class="gallery-item"><img src="bootstrap/images/home-img1.webp" alt="House" onclick="zoomImage(this.src)"></div>
+      <div class="gallery-item"><img src="bootstrap/images/home-img1.webp" alt="House" onclick="zoomImage(this.src)"></div>
+    </div>
+  </div>
 
+  <div class="arrow-controls">
+  <button class="arrow-btn arrow-btn-mobile arrow-left-mobile" onclick="scrollGallery(-1)">❮</button>
+  <button class="arrow-btn arrow-btn-mobile arrow-right-mobile" onclick="scrollGallery(1)">❯</button>
+  </div>
+</div>
+<div class="zoom-modal" id="zoomModal" onclick="closeZoom()">
+  <span class="zoom-close" onclick="closeZoom()">×</span>
+  <img id="zoomedImage" src="" alt="Zoomed">
+</div>
+</div>
             <div class="space-between">
                 <div class="d-flex align-items-center">
                     <div class="stars">

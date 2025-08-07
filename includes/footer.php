@@ -92,7 +92,7 @@
         let currentIndex = 0;
 
         const profileImg = document.querySelector(".profile-img");
-        const userName = document.querySelector("h4");
+        const userName = document.querySelector(".testimonial h4");
         const testimonialText = document.querySelector(".testimonial-text");
         const dots = document.querySelectorAll(".dot");
         const nextbtn =document.querySelector(".next-btn");
@@ -258,7 +258,21 @@ const counters = document.querySelectorAll('.stat-number');
       }
     });
 
-    
+    function scrollGallery(direction) {
+    const container = document.getElementById('galleryScroll');
+    const scrollAmount = container.querySelector('.gallery-item').offsetWidth + 15; // margin
+    container.scrollLeft += direction * scrollAmount;
+  }
+  function zoomImage(src) {
+    const modal = document.getElementById('zoomModal');
+    const zoomedImg = document.getElementById('zoomedImage');
+    zoomedImg.src = src;
+    modal.style.display = 'flex';
+  }
+
+  function closeZoom() {
+    document.getElementById('zoomModal').style.display = 'none';
+  }
     </script>
 
     <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
